@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ "Edit" if application else "Add" }} Application</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>{{ "Edit" if application else "Add" }} Application</h1>
+
+    <form method="POST">
+        <label for="company">Company</label>
+        <select name="company_id" id="company" required>
+            {% for company in companies %}
+            <option value="{{ company.company_id }}"
+                {% if application and application.company_id == company.company_id %}selected{% endif %}>
+                {{ company.name }}
+            </option>
+            {% endfor %}
+        </select>
+
+        <label for="status">Status</label>
+        <select name="status_id" id="status" required>
+            {% for status in statuses %}
+            <option value="{{ status.status_id }}"
+                {% if application and application.status_id == status.status_id %}selected{% endif %}>
+                {{ status.status_name }}
+            </option>
+            {% endfor %}
+        </select>
+
+        <label for="role">Role</label>
+        <input type="text" name="role" id="role" maxlength="150"
+               value="{{ application.role if application else '' }}" required>
+
+        <label for="date">Date Applied</label>
+        <input type="date" name="date_applied" id="date"
+               value="{{ application.date_applied if application else '' }}" required>
+
+        <label for="notes">Notes</label>
+        <textarea name="notes" id="notes">{{ application.notes or '' if application else '' }}</textarea>
+
+        <button type="submit">
+            {{ "Save Changes" if application else "Add Application" }}
+        </button>
+    </form>
+
+    <p><a href="{{ url_for('applications') }}">Back to Applications</a></p>
+</body>
+</html>
