@@ -1,21 +1,39 @@
-
-# CS348 — Job Application Tracker
-
 ## **EXTRA CREDIT — LIVE GOOGLE CLOUD DEPLOYMENT**
 
-**Both the application and PostgreSQL database are deployed on Google Cloud Platform (GCP).**
+**Both the Flask application and PostgreSQL database are fully deployed on Google Cloud Platform (GCP).**
 
-### **[CLICK HERE TO ACCESS THE LIVE APPLICATION](https://cs348-job-tracker-180138621067.us-central1.run.app)**
+### **[CLICK HERE TO ACCESS THE LIVE JOB APPLICATION TRACKER](https://cs348-job-tracker-180138621067.us-central1.run.app/applications)**
 
-**Deployment Details:**
-- Application Hosting: Google Cloud Run
-- Database Hosting: Google Cloud SQL (PostgreSQL 17)
-- Region: us-central1
-- Publicly accessible without authentication
-- Available throughout the grading period ending December 23, 2026
+### How to Use the Live Application
+
+The default homepage displays a simple Hello World message from Stage 1. To access the actual Job Application Tracker, navigate to `/applications` using the link above.
+
+From the Applications page, graders can:
+
+- View all existing job applications.
+- Add new job applications.
+- Edit and delete existing applications.
+- Generate reports filtered by company, status, and date range.
+- Verify that changes to applications are reflected in the reports.
+
+All changes are stored persistently in the cloud-hosted PostgreSQL database.
+
+### Quick Access Links
+
+- [Job Application Tracker](https://cs348-job-tracker-180138621067.us-central1.run.app/applications)
+- [Add New Application](https://cs348-job-tracker-180138621067.us-central1.run.app/applications/new)
+- [Database Connection Test](https://cs348-job-tracker-180138621067.us-central1.run.app/db-test)
+- [Default Homepage](https://cs348-job-tracker-180138621067.us-central1.run.app/)
+
+### Deployment Details
+
+- **Application Hosting:** Google Cloud Run
+- **Database Hosting:** Google Cloud SQL (PostgreSQL 17)
+- **Region:** us-central1
+- **Access:** Publicly accessible without authentication
+- **Availability:** Through December 23, 2026, at 11:59 PM
 
 ---
-
 
 # CS348 Semester Project - Job Application Tracker
 
