@@ -1,4 +1,22 @@
 
+# CS348 — Job Application Tracker
+
+## **EXTRA CREDIT — LIVE GOOGLE CLOUD DEPLOYMENT**
+
+**Both the application and PostgreSQL database are deployed on Google Cloud Platform (GCP).**
+
+### **[CLICK HERE TO ACCESS THE LIVE APPLICATION](https://cs348-job-tracker-180138621067.us-central1.run.app)**
+
+**Deployment Details:**
+- Application Hosting: Google Cloud Run
+- Database Hosting: Google Cloud SQL (PostgreSQL 17)
+- Region: us-central1
+- Publicly accessible without authentication
+- Available throughout the grading period ending December 23, 2026
+
+---
+
+
 # CS348 Semester Project - Job Application Tracker
 
 Andrew Xiao
