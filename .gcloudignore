@@ -1,0 +1,9 @@
+.gcloudignore
+.git
+.gitignore
+.venv/
+__pycache__/
+.env
+.env.*
+.DS_Store
+database/stage2_backup.sql
